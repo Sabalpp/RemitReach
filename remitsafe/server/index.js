@@ -15,10 +15,10 @@ const BEDROCK_MODEL_ID = "us.anthropic.claude-sonnet-4-20250514-v1:0";
 // ─── LLM MODE: "openrouter" | "bedrock" | "mock" ───
 const LLM_MODE = "mock";
 
-const OPENROUTER_KEY = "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";
+const OPENROUTER_KEY = process.env.OPENROUTER_API_KEY;
 const OPENROUTER_MODEL = "anthropic/claude-sonnet-4";
 
-const EXCHANGE_API_KEY = "45b66183fc855a9646fb8a9e";
+const EXCHANGE_API_KEY = process.env.EXCHANGE_RATE_API_KEY;
 const EXCHANGE_API_URL = `https://v6.exchangerate-api.com/v6/${EXCHANGE_API_KEY}/latest/USD`;
 
 const COUNTRIES = {
